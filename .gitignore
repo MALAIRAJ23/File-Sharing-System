@@ -1,0 +1,5 @@
+/lib/
+*.jar
+*.zip
+/target/
+*.class
